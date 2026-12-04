@@ -1,0 +1,11 @@
+path: /home/jora/Georges_files/fruitscan-ai/datasets
+train: images/train
+val: images/val
+
+nc: 4
+
+names:
+  0: apple
+  1: banana
+  2: pear
+  3: orange
