@@ -206,6 +206,30 @@ tar -xzf /путь/к/fruitscan_own.tar.gz
 
 В YAML для обучения `path` может содержать абсолютный путь компьютера разработчика. После распаковки его нужно заменить на абсолютный путь соответствующего каталога датасета; конфигурацию `configs/inference.yaml` для зафиксированной конкурсной модели не изменять.
 
+
+## Лицензии и авторские права
+
+Исходный код FruitScan AI распространяется под лицензией GNU AGPL-3.0.
+
+Использованные сторонние компоненты и наборы данных:
+
+- Ultralytics YOLO11 — AGPL-3.0: https://github.com/ultralytics/ultralytics
+- Fruit Images for Object Detection, Muhammed Buyukkinaci — CC0 1.0: https://www.kaggle.com/datasets/mbkinaci/fruit-images-for-object-detection
+- Pear640, Sergejs Kodors и соавторы — CC BY 4.0: https://www.kaggle.com/datasets/projectlzp201910094/pear640
+- Open Images V7 — изображения CC BY 2.0 согласно метаданным источника, аннотации Google LLC — CC BY 4.0: https://storage.googleapis.com/openimages/web/factsfigures_v7.html
+- Fruit-Detection-Dataset V2, SarmadAhmad — CC BY 4.0: https://universe.roboflow.com/sarmadahmad/fruit-detection-dataset-evgdc/dataset/2
+
+При подготовке обучающих наборов выполнялись отбор изображений, преобразование формата разметки, сопоставление классов и исправление части аннотаций.
+
+Авторские права на сторонние изображения сохраняются за их правообладателями. Сведения об авторах отдельных изображений Open Images приводятся в сопровождающих метаданных.
+
+Тексты лицензий:
+
+- https://creativecommons.org/publicdomain/zero/1.0/
+- https://creativecommons.org/licenses/by/2.0/
+- https://creativecommons.org/licenses/by/4.0/
+- https://www.gnu.org/licenses/agpl-3.0.html
+
 ## 5. Модель и обучение
 
 Используется YOLO11n (около 2,6 млн параметров, 6,4 GFLOPs по сводке модели), начальные веса `yolo11n.pt` от Ultralytics. Компактная модель выбрана для локального CPU-инференса и обучения без выделенного GPU. Сеть предсказывает класс, координаты и уверенность; NMS уменьшает число дублирующих рамок. В приложении используется class-agnostic NMS, чтобы уменьшить перекрывающиеся предсказания разных классов для одного объекта.
