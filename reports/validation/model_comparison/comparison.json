@@ -1,0 +1,221 @@
+{
+  "validation_images": 59,
+  "validation_objects": 150,
+  "validation_backgrounds": 21,
+  "match_iou": 0.5,
+  "max_det": 300,
+  "ultralytics": "8.4.226",
+  "torch": "2.15.0+cpu",
+  "selection": "macro F1, then sum of per-class MAEs, then total-count MAE, then smaller image size",
+  "ap_protocol": "Ultralytics val, conf=0.001, requested class-agnostic NMS; standard validation batching",
+  "finalists": [
+    {
+      "model": "v1",
+      "imgsz": 416,
+      "nms_iou": 0.5,
+      "confidence": 0.3,
+      "macro_f1": 0.890949596212754,
+      "count_mae": 0.2711864406779661,
+      "macro_class_count_mae": 0.0847457627118644,
+      "sum_class_count_mae": 0.3389830508474576,
+      "per_class": {
+        "apple": {
+          "tp": 39,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.9512195121951219,
+          "recall": 0.975,
+          "f1": 0.9629629629629629,
+          "count_mae": 0.05084745762711865
+        },
+        "banana": {
+          "tp": 41,
+          "fp": 8,
+          "fn": 15,
+          "precision": 0.8367346938775511,
+          "recall": 0.7321428571428571,
+          "f1": 0.780952380952381,
+          "count_mae": 0.15254237288135594
+        },
+        "pear": {
+          "tp": 24,
+          "fp": 1,
+          "fn": 8,
+          "precision": 0.96,
+          "recall": 0.75,
+          "f1": 0.8421052631578947,
+          "count_mae": 0.11864406779661017
+        },
+        "orange": {
+          "tp": 22,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.9565217391304348,
+          "recall": 1.0,
+          "f1": 0.9777777777777777,
+          "count_mae": 0.01694915254237288
+        }
+      },
+      "inference_ms_mean": 10.21130523742798,
+      "weights_sha256": "ffee4aa1d94b33c3b2cd4e35238bf8e00392174e029023d59ddb78013375cf63",
+      "map50": 0.9005306752740616,
+      "map50_95": 0.6940811253453232
+    },
+    {
+      "model": "v2",
+      "imgsz": 640,
+      "nms_iou": 0.5,
+      "confidence": 0.6,
+      "macro_f1": 0.7757030004690074,
+      "count_mae": 0.5084745762711864,
+      "macro_class_count_mae": 0.2457627118644068,
+      "sum_class_count_mae": 0.9830508474576272,
+      "per_class": {
+        "apple": {
+          "tp": 32,
+          "fp": 1,
+          "fn": 8,
+          "precision": 0.9696969696969697,
+          "recall": 0.8,
+          "f1": 0.8767123287671232,
+          "count_mae": 0.15254237288135594
+        },
+        "banana": {
+          "tp": 34,
+          "fp": 4,
+          "fn": 22,
+          "precision": 0.8947368421052632,
+          "recall": 0.6071428571428571,
+          "f1": 0.723404255319149,
+          "count_mae": 0.4067796610169492
+        },
+        "pear": {
+          "tp": 19,
+          "fp": 2,
+          "fn": 13,
+          "precision": 0.9047619047619048,
+          "recall": 0.59375,
+          "f1": 0.7169811320754716,
+          "count_mae": 0.22033898305084745
+        },
+        "orange": {
+          "tp": 22,
+          "fp": 12,
+          "fn": 0,
+          "precision": 0.6470588235294118,
+          "recall": 1.0,
+          "f1": 0.7857142857142857,
+          "count_mae": 0.2033898305084746
+        }
+      },
+      "inference_ms_mean": 17.451846796559995,
+      "weights_sha256": "1348f55b4c0aaec5ba0a2b68929292c21ae6b1fcef29f1ec97678a044b697acf",
+      "map50": 0.8325675267591593,
+      "map50_95": 0.6342380451210191
+    },
+    {
+      "model": "v3",
+      "imgsz": 640,
+      "nms_iou": 0.5,
+      "confidence": 0.4,
+      "macro_f1": 0.9205627705627706,
+      "count_mae": 0.2033898305084746,
+      "macro_class_count_mae": 0.0847457627118644,
+      "sum_class_count_mae": 0.3389830508474576,
+      "per_class": {
+        "apple": {
+          "tp": 36,
+          "fp": 1,
+          "fn": 4,
+          "precision": 0.972972972972973,
+          "recall": 0.9,
+          "f1": 0.935064935064935,
+          "count_mae": 0.0847457627118644
+        },
+        "banana": {
+          "tp": 44,
+          "fp": 5,
+          "fn": 12,
+          "precision": 0.8979591836734694,
+          "recall": 0.7857142857142857,
+          "f1": 0.8380952380952381,
+          "count_mae": 0.15254237288135594
+        },
+        "pear": {
+          "tp": 30,
+          "fp": 4,
+          "fn": 2,
+          "precision": 0.8823529411764706,
+          "recall": 0.9375,
+          "f1": 0.9090909090909091,
+          "count_mae": 0.1016949152542373
+        },
+        "orange": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "count_mae": 0.0
+        }
+      },
+      "inference_ms_mean": 17.459361999869344,
+      "weights_sha256": "68a7e660a849329e8f2e5d5a079f15ae2ec6c9c7ca593675cf7f7dfbe50e902b",
+      "map50": 0.926448998087481,
+      "map50_95": 0.7140270396402287
+    }
+  ],
+  "selected": {
+    "model": "v3",
+    "imgsz": 640,
+    "nms_iou": 0.5,
+    "confidence": 0.4,
+    "macro_f1": 0.9205627705627706,
+    "count_mae": 0.2033898305084746,
+    "macro_class_count_mae": 0.0847457627118644,
+    "sum_class_count_mae": 0.3389830508474576,
+    "per_class": {
+      "apple": {
+        "tp": 36,
+        "fp": 1,
+        "fn": 4,
+        "precision": 0.972972972972973,
+        "recall": 0.9,
+        "f1": 0.935064935064935,
+        "count_mae": 0.0847457627118644
+      },
+      "banana": {
+        "tp": 44,
+        "fp": 5,
+        "fn": 12,
+        "precision": 0.8979591836734694,
+        "recall": 0.7857142857142857,
+        "f1": 0.8380952380952381,
+        "count_mae": 0.15254237288135594
+      },
+      "pear": {
+        "tp": 30,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.8823529411764706,
+        "recall": 0.9375,
+        "f1": 0.9090909090909091,
+        "count_mae": 0.1016949152542373
+      },
+      "orange": {
+        "tp": 22,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "count_mae": 0.0
+      }
+    },
+    "inference_ms_mean": 17.459361999869344,
+    "weights_sha256": "68a7e660a849329e8f2e5d5a079f15ae2ec6c9c7ca593675cf7f7dfbe50e902b",
+    "map50": 0.926448998087481,
+    "map50_95": 0.7140270396402287
+  }
+}

@@ -1,6 +1,5 @@
-# Provisional settings: select the working point on our validation set before final evaluation.
 weights: models/best.pt
 confidence: 0.40
 imgsz: 640
-nms_iou: 0.60
+nms_iou: 0.50
 max_det: 300

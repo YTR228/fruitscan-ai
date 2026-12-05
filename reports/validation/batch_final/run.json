@@ -1,0 +1,40 @@
+{
+  "frozen": {
+    "inference": {
+      "weights": "models/best.pt",
+      "weights_sha256": "68a7e660a849329e8f2e5d5a079f15ae2ec6c9c7ca593675cf7f7dfbe50e902b",
+      "confidence": 0.4,
+      "imgsz": 640,
+      "nms_iou": 0.5,
+      "max_det": 300,
+      "classes": [
+        "apple",
+        "banana",
+        "pear",
+        "orange"
+      ],
+      "device": "cpu",
+      "python": "3.13.5",
+      "ultralytics": "8.4.226",
+      "torch": "2.15.0+cpu",
+      "files_sha256": {
+        "configs/inference.yaml": "83a6e154fd0ed13b73f79a11523ca318ce823df23ed43feab427b2e78a3a0874",
+        "app/config.py": "d02cfc34d7130ec8ab5bb60dbca1f770ec555f0283710f1a7aaaa743b34d3f62",
+        "app/services/detector.py": "33e6a2af2471c6a5b0b95f2291578034cbaf6cf7416bc26447700df0fcf9be04",
+        "app/services/image_processing.py": "4a21e26ad192055c04568e72b13234d7446670f7898aa77075fddd343887c814",
+        "ml/batch_predict.py": "226e6d744fa92e95ace18b6c16b52dbf71669c8bd2379fcd963e9a9eea73a584"
+      }
+    },
+    "comparison_sha256": "2e2aadc99806f9f0a2121233bb5c3a946c7ac25b22d05cf0e05ae4b596104b44",
+    "selected_model": "v3",
+    "match_iou": 0.5,
+    "note": "Selection on own validation only; freeze before organizer set opens."
+  },
+  "images": 59,
+  "images_without_predictions": 23,
+  "predicted_objects": 142,
+  "inference_ms_mean": 19.89770459359703,
+  "processing_seconds": 2.6220199599993066,
+  "platform": "Linux-6.12.118+deb13-amd64-x86_64-with-glibc2.41",
+  "cpu": ""
+}
