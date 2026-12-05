@@ -111,7 +111,7 @@ def main():
     val_yaml.write_text(yaml.safe_dump(dict(path=str(ROOT/'datasets'), train='images/train', val='images/val', names=dict(enumerate(CLASSES))), sort_keys=False))
     print(f'Own validation: {len(images)} images, {sum(map(len, truths))} objects, {sum(not x for x in truths)} backgrounds', flush=True)
     all_rows, finalists = [], []
-    for version in ('v1', 'v2', 'v3'):
+    for version in ('v1', 'v2', 'v3', 'v4'):
         weight = ROOT / 'models' / f'fruitscan_{version}.pt'
         if not weight.is_file():
             raise FileNotFoundError(weight)
